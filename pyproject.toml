@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causalmark-net-research"
+version = "0.1.0"
+description = "Research inference and aggregate evidence for CausalMark-Net"
+requires-python = ">=3.10,<3.12"
+dependencies = []
+
+[project.optional-dependencies]
+inference = ["numpy==2.2.6", "opencv-python==4.10.0.84", "torch==2.4.1", "torchvision==0.19.1"]
+
+[project.scripts]
+causalmark = "causalmark.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["causalmark*"]
+
+[tool.setuptools.package-data]
+causalmark = ["checkpoints.json"]

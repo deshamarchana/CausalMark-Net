@@ -1,0 +1,31 @@
+{
+    "configuration": {
+        "seed": 42,
+        "image_size": 256,
+        "batch_pairs": 8,
+        "num_workers": 2,
+        "max_epochs": 12,
+        "early_stopping_patience": 4,
+        "learning_rate": 0.0001,
+        "minimum_learning_rate": 1e-06,
+        "weight_decay": 0.0001,
+        "minimum_auc_improvement": 0.0001,
+        "pretrained_weights": "IMAGENET1K_V1",
+        "precision": "FP32",
+        "models": [
+            "B01_ResNet18_Clean",
+            "B02_ResNet18_Augmented"
+        ]
+    },
+    "step06_protocol_sha256": "761d0f4a09213c110ed95f8d01accd6e06c6cac1b74ee82371ae4be925dad448",
+    "base_manifest_sha256": "e85d9a3f6c0f2453ecbf3a7b184143a28f78c791bb73166cc2504ef6d1c8d640",
+    "quadruplet_manifest_sha256": "49b03e910d442fcc8976f6c9dbbef87e79009c74070d5a6a18d8e0cf6afbc240",
+    "validation_panel_sha256": "f43b91c6fbf5b730c4066ed85aeca9187db3d0a20293501a4ab0ba6f850aefe3",
+    "training_script_sha256": "652ea6ecf4ff1405026ac0f6a84a1d68304155c3e09a8f27c645e9794bfa6bd0",
+    "selection_metric": "MEAN_CLEAN_MARKED_VALIDATION_AUC",
+    "test_evaluation": false,
+    "training_seeds": [
+        42
+    ],
+    "signature": "ca486beb889bacabe562d5f74b418f9ae4c921edd63b4a12788d763a3dd16193"
+}

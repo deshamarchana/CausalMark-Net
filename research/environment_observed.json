@@ -1,0 +1,24 @@
+{
+  "python": "3.10.22 | packaged by Anaconda, Inc. | (main, Oct 29 2026, 20:28:38) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "package_versions": {
+    "torch": "2.4.1+cu121",
+    "torchvision": "0.19.1+cu121",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.9",
+    "scipy": "1.15.3",
+    "opencv-python": "4.10.0.84",
+    "pillow": "12.3.0",
+    "pywavelets": "1.8.0",
+    "timm": "1.0.32",
+    "tqdm": "4.70.2"
+  },
+  "training_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "training_gpu": "NVIDIA Quadro P5200"
+}

@@ -1,0 +1,4 @@
+seed,subspace_rank,embedding_dimension,maximum_orthogonality_error
+42,16,192,2.384185791015625e-07
+123,16,192,2.384185791015625e-07
+2026,16,192,1.7881393432617188e-07

@@ -1,0 +1,553 @@
+{
+  "bootstrap_repetitions": 5000,
+  "evaluation_type": "RETROSPECTIVE_SECONDARY",
+  "model_summary": [
+    {
+      "model": "B06_EfficientNet_DualHead",
+      "regime": "SEEN_FAMILY",
+      "metric": "marked_auc",
+      "point_estimate": 0.9798313193782099,
+      "ci95_lower": 0.9728211548462801,
+      "ci95_upper": 0.9862102764675988
+    },
+    {
+      "model": "B06_EfficientNet_DualHead",
+      "regime": "SEEN_FAMILY",
+      "metric": "watermark_auc",
+      "point_estimate": 0.8545825185222139,
+      "ci95_lower": 0.8530653572629365,
+      "ci95_upper": 0.8558177951147516
+    },
+    {
+      "model": "B06_EfficientNet_DualHead",
+      "regime": "SEEN_FAMILY",
+      "metric": "joint_macro_f1",
+      "point_estimate": 0.741804224202003,
+      "ci95_lower": 0.731221938879706,
+      "ci95_upper": 0.751984942131148
+    },
+    {
+      "model": "B06_EfficientNet_DualHead",
+      "regime": "SEEN_FAMILY",
+      "metric": "watermarked_deepfake_f1",
+      "point_estimate": 0.6564840492367243,
+      "ci95_lower": 0.646188510926514,
+      "ci95_upper": 0.6659367154404451
+    },
+    {
+      "model": "B07_EfficientNet_SpatialSpectral",
+      "regime": "SEEN_FAMILY",
+      "metric": "marked_auc",
+      "point_estimate": 0.9802904430156525,
+      "ci95_lower": 0.9733126513099596,
+      "ci95_upper": 0.9866357036975479
+    },
+    {
+      "model": "B07_EfficientNet_SpatialSpectral",
+      "regime": "SEEN_FAMILY",
+      "metric": "watermark_auc",
+      "point_estimate": 0.867066726863451,
+      "ci95_lower": 0.8659120338984434,
+      "ci95_upper": 0.8684286118214638
+    },
+    {
+      "model": "B07_EfficientNet_SpatialSpectral",
+      "regime": "SEEN_FAMILY",
+      "metric": "joint_macro_f1",
+      "point_estimate": 0.7504231493161542,
+      "ci95_lower": 0.738864626502069,
+      "ci95_upper": 0.7615788441958538
+    },
+    {
+      "model": "B07_EfficientNet_SpatialSpectral",
+      "regime": "SEEN_FAMILY",
+      "metric": "watermarked_deepfake_f1",
+      "point_estimate": 0.6655829080787211,
+      "ci95_lower": 0.6548347662185996,
+      "ci95_upper": 0.6757662118296237
+    },
+    {
+      "model": "V4_EfficientNet_ForgeryPreserving",
+      "regime": "SEEN_FAMILY",
+      "metric": "marked_auc",
+      "point_estimate": 0.9779026195682488,
+      "ci95_lower": 0.9698009858965575,
+      "ci95_upper": 0.9850417283893835
+    },
+    {
+      "model": "V4_EfficientNet_ForgeryPreserving",
+      "regime": "SEEN_FAMILY",
+      "metric": "watermark_auc",
+      "point_estimate": 0.8707438473799397,
+      "ci95_lower": 0.8689475160691567,
+      "ci95_upper": 0.8727224905108013
+    },
+    {
+      "model": "V4_EfficientNet_ForgeryPreserving",
+      "regime": "SEEN_FAMILY",
+      "metric": "joint_macro_f1",
+      "point_estimate": 0.7492988837905796,
+      "ci95_lower": 0.7381666034509509,
+      "ci95_upper": 0.7598983674660059
+    },
+    {
+      "model": "V4_EfficientNet_ForgeryPreserving",
+      "regime": "SEEN_FAMILY",
+      "metric": "watermarked_deepfake_f1",
+      "point_estimate": 0.6683311484046935,
+      "ci95_lower": 0.657733844885686,
+      "ci95_upper": 0.6783880326584141
+    },
+    {
+      "model": "B06_EfficientNet_DualHead",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "marked_auc",
+      "point_estimate": 0.9811508666078985,
+      "ci95_lower": 0.9743029122515235,
+      "ci95_upper": 0.9873721644073606
+    },
+    {
+      "model": "B06_EfficientNet_DualHead",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "watermark_auc",
+      "point_estimate": 0.7170250103139936,
+      "ci95_lower": 0.7041796309422323,
+      "ci95_upper": 0.7308717805163204
+    },
+    {
+      "model": "B06_EfficientNet_DualHead",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "joint_macro_f1",
+      "point_estimate": 0.4021831383049264,
+      "ci95_lower": 0.38286650069770356,
+      "ci95_upper": 0.42322933667403345
+    },
+    {
+      "model": "B06_EfficientNet_DualHead",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "watermarked_deepfake_f1",
+      "point_estimate": 0.17436578321056673,
+      "ci95_lower": 0.13577422963317745,
+      "ci95_upper": 0.21616290615986083
+    },
+    {
+      "model": "B07_EfficientNet_SpatialSpectral",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "marked_auc",
+      "point_estimate": 0.9804468796630429,
+      "ci95_lower": 0.9731215015757896,
+      "ci95_upper": 0.9869507182639304
+    },
+    {
+      "model": "B07_EfficientNet_SpatialSpectral",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "watermark_auc",
+      "point_estimate": 0.9417503096108043,
+      "ci95_lower": 0.932177557207109,
+      "ci95_upper": 0.9508381283937055
+    },
+    {
+      "model": "B07_EfficientNet_SpatialSpectral",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "joint_macro_f1",
+      "point_estimate": 0.7563223568661974,
+      "ci95_lower": 0.7369253800385768,
+      "ci95_upper": 0.7752250262648024
+    },
+    {
+      "model": "B07_EfficientNet_SpatialSpectral",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "watermarked_deepfake_f1",
+      "point_estimate": 0.7108850634267018,
+      "ci95_lower": 0.6847264126593338,
+      "ci95_upper": 0.7355224677698265
+    },
+    {
+      "model": "V4_EfficientNet_ForgeryPreserving",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "marked_auc",
+      "point_estimate": 0.9784500959454794,
+      "ci95_lower": 0.9700222612793394,
+      "ci95_upper": 0.985701243692858
+    },
+    {
+      "model": "V4_EfficientNet_ForgeryPreserving",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "watermark_auc",
+      "point_estimate": 0.9403512763421799,
+      "ci95_lower": 0.9275859466956822,
+      "ci95_upper": 0.9517533988223444
+    },
+    {
+      "model": "V4_EfficientNet_ForgeryPreserving",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "joint_macro_f1",
+      "point_estimate": 0.7406251170864457,
+      "ci95_lower": 0.7210314124673969,
+      "ci95_upper": 0.7598541335493673
+    },
+    {
+      "model": "V4_EfficientNet_ForgeryPreserving",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "watermarked_deepfake_f1",
+      "point_estimate": 0.698626635332752,
+      "ci95_lower": 0.6703086571805555,
+      "ci95_upper": 0.724375438616294
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "SEEN_FAMILY",
+      "metric": "marked_auc",
+      "difference_pp": -0.192869981,
+      "ci95_lower_pp": -0.3915121114,
+      "ci95_upper_pp": -0.0194712225,
+      "interval_interpretation": "BELOW_ZERO",
+      "primary_endpoint": false,
+      "adjusted_ci_lower_pp": null,
+      "adjusted_ci_upper_pp": null
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "SEEN_FAMILY",
+      "metric": "watermark_auc",
+      "difference_pp": 1.6161328858,
+      "ci95_lower_pp": 1.4801008998,
+      "ci95_upper_pp": 1.7766311068,
+      "interval_interpretation": "ABOVE_ZERO",
+      "primary_endpoint": false,
+      "adjusted_ci_lower_pp": null,
+      "adjusted_ci_upper_pp": null
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "SEEN_FAMILY",
+      "metric": "joint_macro_f1",
+      "difference_pp": 0.7494659589,
+      "ci95_lower_pp": 0.2407443753,
+      "ci95_upper_pp": 1.249357661,
+      "interval_interpretation": "ABOVE_ZERO",
+      "primary_endpoint": true,
+      "adjusted_ci_lower_pp": 0.1003146188,
+      "adjusted_ci_upper_pp": 1.3891768024
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "SEEN_FAMILY",
+      "metric": "watermarked_deepfake_f1",
+      "difference_pp": 1.1847099168,
+      "ci95_lower_pp": 0.6917822773,
+      "ci95_upper_pp": 1.7174155577,
+      "interval_interpretation": "ABOVE_ZERO",
+      "primary_endpoint": false,
+      "adjusted_ci_lower_pp": null,
+      "adjusted_ci_upper_pp": null
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "marked_auc",
+      "difference_pp": -0.2700770662,
+      "ci95_lower_pp": -0.4979876989,
+      "ci95_upper_pp": -0.0738603005,
+      "interval_interpretation": "BELOW_ZERO",
+      "primary_endpoint": false,
+      "adjusted_ci_lower_pp": null,
+      "adjusted_ci_upper_pp": null
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "watermark_auc",
+      "difference_pp": 22.3326266028,
+      "ci95_lower_pp": 21.1785758353,
+      "ci95_upper_pp": 23.3748304416,
+      "interval_interpretation": "ABOVE_ZERO",
+      "primary_endpoint": false,
+      "adjusted_ci_lower_pp": null,
+      "adjusted_ci_upper_pp": null
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "joint_macro_f1",
+      "difference_pp": 33.8441978782,
+      "ci95_lower_pp": 31.226818562,
+      "ci95_upper_pp": 36.3366089007,
+      "interval_interpretation": "ABOVE_ZERO",
+      "primary_endpoint": true,
+      "adjusted_ci_lower_pp": 30.4291673154,
+      "adjusted_ci_upper_pp": 36.9597791096
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "watermarked_deepfake_f1",
+      "difference_pp": 52.4260852122,
+      "ci95_lower_pp": 48.0474392293,
+      "ci95_upper_pp": 56.6905497643,
+      "interval_interpretation": "ABOVE_ZERO",
+      "primary_endpoint": false,
+      "adjusted_ci_lower_pp": null,
+      "adjusted_ci_upper_pp": null
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "SEEN_FAMILY",
+      "metric": "marked_auc",
+      "difference_pp": -0.2387823447,
+      "ci95_lower_pp": -0.4621632627,
+      "ci95_upper_pp": -0.0478728915,
+      "interval_interpretation": "BELOW_ZERO",
+      "primary_endpoint": false,
+      "adjusted_ci_lower_pp": null,
+      "adjusted_ci_upper_pp": null
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "SEEN_FAMILY",
+      "metric": "watermark_auc",
+      "difference_pp": 0.3677120516,
+      "ci95_lower_pp": 0.2721855776,
+      "ci95_upper_pp": 0.4713256457,
+      "interval_interpretation": "ABOVE_ZERO",
+      "primary_endpoint": false,
+      "adjusted_ci_lower_pp": null,
+      "adjusted_ci_upper_pp": null
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "SEEN_FAMILY",
+      "metric": "joint_macro_f1",
+      "difference_pp": -0.1124265526,
+      "ci95_lower_pp": -0.560448995,
+      "ci95_upper_pp": 0.3245585846,
+      "interval_interpretation": "INCLUDES_ZERO",
+      "primary_endpoint": true,
+      "adjusted_ci_lower_pp": -0.700045154,
+      "adjusted_ci_upper_pp": 0.4339718341
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "SEEN_FAMILY",
+      "metric": "watermarked_deepfake_f1",
+      "difference_pp": 0.2748240326,
+      "ci95_lower_pp": -0.145834078,
+      "ci95_upper_pp": 0.6797688008,
+      "interval_interpretation": "INCLUDES_ZERO",
+      "primary_endpoint": false,
+      "adjusted_ci_lower_pp": null,
+      "adjusted_ci_upper_pp": null
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "marked_auc",
+      "difference_pp": -0.1996783718,
+      "ci95_lower_pp": -0.4326391833,
+      "ci95_upper_pp": -0.0072305573,
+      "interval_interpretation": "BELOW_ZERO",
+      "primary_endpoint": false,
+      "adjusted_ci_lower_pp": null,
+      "adjusted_ci_upper_pp": null
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "watermark_auc",
+      "difference_pp": -0.1399033269,
+      "ci95_lower_pp": -0.7205290852,
+      "ci95_upper_pp": 0.4167733226,
+      "interval_interpretation": "INCLUDES_ZERO",
+      "primary_endpoint": false,
+      "adjusted_ci_lower_pp": null,
+      "adjusted_ci_upper_pp": null
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "joint_macro_f1",
+      "difference_pp": -1.569723978,
+      "ci95_lower_pp": -2.3442141198,
+      "ci95_upper_pp": -0.7690096717,
+      "interval_interpretation": "BELOW_ZERO",
+      "primary_endpoint": true,
+      "adjusted_ci_lower_pp": -2.5563986979,
+      "adjusted_ci_upper_pp": -0.562980843
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "watermarked_deepfake_f1",
+      "difference_pp": -1.2258428094,
+      "ci95_lower_pp": -2.2946881962,
+      "ci95_upper_pp": -0.1482069827,
+      "interval_interpretation": "BELOW_ZERO",
+      "primary_endpoint": false,
+      "adjusted_ci_lower_pp": null,
+      "adjusted_ci_upper_pp": null
+    }
+  ],
+  "external_macro_comparisons": [
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "SEEN_FAMILY",
+      "metric": "marked_auc",
+      "difference_pp": -1.2674145937685122,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "SEEN_FAMILY",
+      "metric": "watermark_auc",
+      "difference_pp": 3.3947763248955765,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "SEEN_FAMILY",
+      "metric": "joint_macro_f1",
+      "difference_pp": 1.1215786558642638,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "SEEN_FAMILY",
+      "metric": "watermarked_deepfake_f1",
+      "difference_pp": -0.5726272403559163,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "marked_auc",
+      "difference_pp": -1.3207996737696015,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "watermark_auc",
+      "difference_pp": 22.866083939110183,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "joint_macro_f1",
+      "difference_pp": 19.77943097057303,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B06_EfficientNet_DualHead",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "watermarked_deepfake_f1",
+      "difference_pp": 23.072405103735232,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "SEEN_FAMILY",
+      "metric": "marked_auc",
+      "difference_pp": -0.5777916305890862,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "SEEN_FAMILY",
+      "metric": "watermark_auc",
+      "difference_pp": 0.548888090198596,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "SEEN_FAMILY",
+      "metric": "joint_macro_f1",
+      "difference_pp": -0.8157874627105155,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "SEEN_FAMILY",
+      "metric": "watermarked_deepfake_f1",
+      "difference_pp": -2.07751337679023,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "marked_auc",
+      "difference_pp": -0.17662778010240077,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "watermark_auc",
+      "difference_pp": 0.030468163680597016,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "joint_macro_f1",
+      "difference_pp": -1.9040660995738978,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    },
+    {
+      "proposed": "V4_EfficientNet_ForgeryPreserving",
+      "comparator": "B07_EfficientNet_SpatialSpectral",
+      "regime": "HELDOUT_FAMILY",
+      "metric": "watermarked_deepfake_f1",
+      "difference_pp": -3.259562895789503,
+      "inference": "DESCRIPTIVE_ONLY_SOURCE_INDEPENDENCE_UNCERTIFIED"
+    }
+  ],
+  "scientific_constraints": {
+    "source_group_clustered_bootstrap": true,
+    "shared_paired_resampling": true,
+    "three_training_seeds_fixed": true,
+    "original_point_estimates_reconciled": true,
+    "primary_endpoint": "JOINT_MACRO_F1",
+    "primary_comparison_family_size": 4,
+    "bonferroni_primary_intervals": true,
+    "external_results_descriptive_only": true,
+    "external_source_independence_certified": false,
+    "retrospective_evaluation": true,
+    "independent_confirmatory_superiority": false,
+    "additional_training_performed": false,
+    "original_artifacts_preserved": true
+  }
+}

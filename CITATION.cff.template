@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated research article."
+title: "CausalMark-Net"
+type: software
+version: 0.1.0
+authors:
+  - family-names: "CONFIRM FAMILY NAME"
+    given-names: "CONFIRM GIVEN NAME"
+repository-code: "https://github.com/OWNER/CausalMark-Net"

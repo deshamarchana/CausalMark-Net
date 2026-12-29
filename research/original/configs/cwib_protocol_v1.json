@@ -1,0 +1,74 @@
+{
+    "color_format": "RGB",
+    "external_image_payloads_accessed": false,
+    "external_images_used_for_training": false,
+    "external_input_sha256": "7179ab3a54716cf599f0edcd10a9f9376e489071a862d4e7b065f285e0e9e7ae",
+    "ffpp_input_sha256": "5e0185aa281537c293e721797cb49cc5aead7de434bc6f665873ce79d774dc3f",
+    "generation_mode": "ON_DEMAND",
+    "heldout_family": "haar_wavelet",
+    "heldout_methods": [
+        "dwt_qim",
+        "dwt_order"
+    ],
+    "image_size": 256,
+    "intervention_order": "POST_MANIPULATION_AND_PREPROCESSING",
+    "master_seed": 42,
+    "methods": {
+        "dct_order": "block_dct",
+        "dct_qim": "block_dct",
+        "dwt_order": "haar_wavelet",
+        "dwt_qim": "haar_wavelet",
+        "lsb_direct": "spatial_lsb",
+        "lsb_parity": "spatial_lsb",
+        "visible_logo": "visible_overlay",
+        "visible_text": "visible_overlay",
+        "visible_tiled": "visible_overlay"
+    },
+    "payload_bits": 32,
+    "protocol_version": "CWIB-V1",
+    "seen_methods": [
+        "visible_text",
+        "visible_logo",
+        "visible_tiled",
+        "lsb_direct",
+        "lsb_parity",
+        "dct_qim",
+        "dct_order"
+    ],
+    "storage_dtype": "uint8",
+    "strengths": [
+        1,
+        2,
+        3
+    ],
+    "test_methods": [
+        "visible_text",
+        "visible_logo",
+        "visible_tiled",
+        "lsb_direct",
+        "lsb_parity",
+        "dct_qim",
+        "dct_order",
+        "dwt_qim",
+        "dwt_order"
+    ],
+    "train_methods": [
+        "visible_text",
+        "visible_logo",
+        "visible_tiled",
+        "lsb_direct",
+        "lsb_parity",
+        "dct_qim",
+        "dct_order"
+    ],
+    "validation_methods": [
+        "visible_text",
+        "visible_logo",
+        "visible_tiled",
+        "lsb_direct",
+        "lsb_parity",
+        "dct_qim",
+        "dct_order"
+    ],
+    "watermark_code_sha256": "5f3ae8f8ce2e33c0478e012ed16bc424907be3a8220915b6fc46904ce5a332d4"
+}

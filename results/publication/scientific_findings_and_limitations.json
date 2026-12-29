@@ -1,0 +1,44 @@
+{
+  "watermark_energy_suppression_pct": 89.0678886480552,
+  "forgery_contrast_retention_pct": 99.17874179715102,
+  "clean_feature_energy_retention_pct": 99.64741603409507,
+  "watermark_basis_capture_pct": 90.9799313573075,
+  "v4_vs_b06_heldout_joint_f1": {
+    "proposed": "V4_EfficientNet_ForgeryPreserving",
+    "comparator": "B06_EfficientNet_DualHead",
+    "regime": "HELDOUT_FAMILY",
+    "metric": "joint_macro_f1",
+    "difference_pp": 33.8441978782,
+    "ci95_lower_pp": 31.226818562,
+    "ci95_upper_pp": 36.3366089007,
+    "interval_interpretation": "ABOVE_ZERO",
+    "primary_endpoint": true,
+    "adjusted_ci_lower_pp": 30.4291673154,
+    "adjusted_ci_upper_pp": 36.9597791096
+  },
+  "v4_vs_b07_heldout_joint_f1": {
+    "proposed": "V4_EfficientNet_ForgeryPreserving",
+    "comparator": "B07_EfficientNet_SpatialSpectral",
+    "regime": "HELDOUT_FAMILY",
+    "metric": "joint_macro_f1",
+    "difference_pp": -1.569723978,
+    "ci95_lower_pp": -2.3442141198,
+    "ci95_upper_pp": -0.7690096717,
+    "interval_interpretation": "BELOW_ZERO",
+    "primary_endpoint": true,
+    "adjusted_ci_lower_pp": -2.5563986979,
+    "adjusted_ci_upper_pp": -0.562980843
+  },
+  "projection_marked_auc_effect_pp": -0.06982432326199846,
+  "projection_joint_f1_effect_pp": 0.030862284334383833,
+  "limitations": [
+    "V4 evaluation is retrospective.",
+    "V4 does not universally outperform B07.",
+    "Feature energy retention is not direct proof of semantic information preservation.",
+    "The projection bypass uses a frozen head and is not a retrained ablation.",
+    "External source independence is uncertified.",
+    "External results are descriptive.",
+    "Step 26 shared watermark-head baselines must remain distinct from native dual-head comparisons in Step 29.",
+    "Independent confirmatory superiority has not been established."
+  ]
+}

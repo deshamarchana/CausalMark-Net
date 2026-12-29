@@ -1,0 +1,17 @@
+proposed,comparator,regime,metric,difference_pp,ci95_lower_pp,ci95_upper_pp,interval_interpretation,primary_endpoint,adjusted_ci_lower_pp,adjusted_ci_upper_pp
+V4_EfficientNet_ForgeryPreserving,B06_EfficientNet_DualHead,SEEN_FAMILY,marked_auc,-0.192869981,-0.3915121114,-0.0194712225,BELOW_ZERO,False,,
+V4_EfficientNet_ForgeryPreserving,B06_EfficientNet_DualHead,SEEN_FAMILY,watermark_auc,1.6161328858,1.4801008998,1.7766311068,ABOVE_ZERO,False,,
+V4_EfficientNet_ForgeryPreserving,B06_EfficientNet_DualHead,SEEN_FAMILY,joint_macro_f1,0.7494659589,0.2407443753,1.249357661,ABOVE_ZERO,True,0.1003146188,1.3891768024
+V4_EfficientNet_ForgeryPreserving,B06_EfficientNet_DualHead,SEEN_FAMILY,watermarked_deepfake_f1,1.1847099168,0.6917822773,1.7174155577,ABOVE_ZERO,False,,
+V4_EfficientNet_ForgeryPreserving,B06_EfficientNet_DualHead,HELDOUT_FAMILY,marked_auc,-0.2700770662,-0.4979876989,-0.0738603005,BELOW_ZERO,False,,
+V4_EfficientNet_ForgeryPreserving,B06_EfficientNet_DualHead,HELDOUT_FAMILY,watermark_auc,22.3326266028,21.1785758353,23.3748304416,ABOVE_ZERO,False,,
+V4_EfficientNet_ForgeryPreserving,B06_EfficientNet_DualHead,HELDOUT_FAMILY,joint_macro_f1,33.8441978782,31.226818562,36.3366089007,ABOVE_ZERO,True,30.4291673154,36.9597791096
+V4_EfficientNet_ForgeryPreserving,B06_EfficientNet_DualHead,HELDOUT_FAMILY,watermarked_deepfake_f1,52.4260852122,48.0474392293,56.6905497643,ABOVE_ZERO,False,,
+V4_EfficientNet_ForgeryPreserving,B07_EfficientNet_SpatialSpectral,SEEN_FAMILY,marked_auc,-0.2387823447,-0.4621632627,-0.0478728915,BELOW_ZERO,False,,
+V4_EfficientNet_ForgeryPreserving,B07_EfficientNet_SpatialSpectral,SEEN_FAMILY,watermark_auc,0.3677120516,0.2721855776,0.4713256457,ABOVE_ZERO,False,,
+V4_EfficientNet_ForgeryPreserving,B07_EfficientNet_SpatialSpectral,SEEN_FAMILY,joint_macro_f1,-0.1124265526,-0.560448995,0.3245585846,INCLUDES_ZERO,True,-0.700045154,0.4339718341
+V4_EfficientNet_ForgeryPreserving,B07_EfficientNet_SpatialSpectral,SEEN_FAMILY,watermarked_deepfake_f1,0.2748240326,-0.145834078,0.6797688008,INCLUDES_ZERO,False,,
+V4_EfficientNet_ForgeryPreserving,B07_EfficientNet_SpatialSpectral,HELDOUT_FAMILY,marked_auc,-0.1996783718,-0.4326391833,-0.0072305573,BELOW_ZERO,False,,
+V4_EfficientNet_ForgeryPreserving,B07_EfficientNet_SpatialSpectral,HELDOUT_FAMILY,watermark_auc,-0.1399033269,-0.7205290852,0.4167733226,INCLUDES_ZERO,False,,
+V4_EfficientNet_ForgeryPreserving,B07_EfficientNet_SpatialSpectral,HELDOUT_FAMILY,joint_macro_f1,-1.569723978,-2.3442141198,-0.7690096717,BELOW_ZERO,True,-2.5563986979,-0.562980843
+V4_EfficientNet_ForgeryPreserving,B07_EfficientNet_SpatialSpectral,HELDOUT_FAMILY,watermarked_deepfake_f1,-1.2258428094,-2.2946881962,-0.1482069827,BELOW_ZERO,False,,
